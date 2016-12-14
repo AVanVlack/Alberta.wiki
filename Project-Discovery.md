@@ -1,5 +1,3 @@
-# Project Discovery
-
 ## Stack Thoughts and Lists
 
 ### Build
