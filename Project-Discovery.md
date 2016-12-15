@@ -17,6 +17,6 @@
 ## Interaction elements
 
 ### Building Scrolling
-*Smooth horizontal scrolling
-*Mouse cursor changes to custom arrow for next/prev
+* Smooth horizontal scrolling
+* Mouse cursor changes to custom arrow for next/prev
 
