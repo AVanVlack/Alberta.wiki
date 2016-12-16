@@ -20,3 +20,6 @@
 * Smooth horizontal scrolling
 * Mouse cursor changes to custom arrow for next/prev
 
+### Scroll Position Events
+* waypoints library or custom handler.
+
