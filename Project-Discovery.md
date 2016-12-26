@@ -21,5 +21,5 @@
 * Mouse cursor changes to custom arrow for next/prev
 
 ### Scroll Position Events
-* waypoints or in-view library, or a custom handler.
+* scrollmagic, waypoints or in-view library, or a custom handler.
 
